@@ -2,6 +2,7 @@
 .windsurf/
 node_modules/
 */node_modules/
+.kilocodemodes
 
 # Environment files
 .env
