@@ -51,14 +51,44 @@ CuraLink/
 
 ## 🚀 Getting Started
 
-### Prerequisites
+### Quick Start (Recommended)
+
+**For Windows users:**
+```bash
+# Simple setup with automatic environment creation
+start-dev-simple.bat
+
+# OR for minimal setup without AI features
+start-minimal.bat
+```
+
+**For Linux/Mac users:**
+```bash
+chmod +x start-dev.sh
+./start-dev.sh
+```
+
+These scripts will automatically:
+- Check for required dependencies (Python 3.9+, Node.js 18+)
+- Install all necessary packages
+- Set up the Python virtual environment
+- Start both frontend and backend servers
+
+Once running, visit:
+- **Frontend**: http://localhost:3000
+- **Backend API**: http://localhost:8000
+- **API Documentation**: http://localhost:8000/docs
+
+### Manual Setup
+
+#### Prerequisites
 
 - Node.js 18+ and npm
 - Python 3.9+
 - PostgreSQL database
 - Redis (optional, for caching)
 
-### Frontend Setup
+#### Frontend Setup
 
 1. Navigate to the frontend directory:
 ```bash
@@ -77,7 +107,7 @@ npm run dev
 
 The frontend will be available at `http://localhost:3000`
 
-### Backend Setup
+#### Backend Setup
 
 1. Navigate to the backend directory:
 ```bash
@@ -92,7 +122,11 @@ source venv/bin/activate  # On Windows: venv\Scripts\activate
 
 3. Install dependencies:
 ```bash
+# For full features including AI
 pip install -r requirements.txt
+
+# OR for basic features without AI
+pip install -r requirements-basic.txt
 ```
 
 4. Set up environment variables:
@@ -107,6 +141,15 @@ uvicorn main:app --reload
 ```
 
 The backend API will be available at `http://localhost:8000`
+
+### Available Startup Scripts
+
+| Script | Platform | Features | Use Case |
+|--------|----------|----------|----------|
+| `start-dev.bat` | Windows | Full features | Quick development setup |
+| `start-dev-simple.bat` | Windows | Full features + environment checks | Recommended for Windows |
+| `start-minimal.bat` | Windows | Basic features (no AI) | Testing without AI dependencies |
+| `start-dev.sh` | Linux/Mac | Full features | Unix-based systems |
 
 ### API Documentation
 
